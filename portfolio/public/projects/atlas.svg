@@ -1,0 +1,15 @@
+<svg width="1200" height="675" viewBox="0 0 1200 675" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="atlas-bg" x1="0" y1="0" x2="1200" y2="675" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0F172A"/>
+      <stop offset="1" stop-color="#1D4ED8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#atlas-bg)"/>
+  <rect x="120" y="120" width="960" height="435" rx="24" fill="#ffffff" fill-opacity="0.1"/>
+  <path d="M210 430C320 310 420 370 520 290C610 220 740 210 910 270" stroke="#93C5FD" stroke-width="14" stroke-linecap="round"/>
+  <circle cx="520" cy="290" r="16" fill="#E2E8F0"/>
+  <circle cx="910" cy="270" r="16" fill="#E2E8F0"/>
+  <text x="170" y="205" fill="#E2E8F0" font-family="Inter, Arial" font-size="64" font-weight="700">Atlas</text>
+  <text x="170" y="258" fill="#BFDBFE" font-family="Inter, Arial" font-size="28">Smart itinerary and travel sharing platform</text>
+</svg>

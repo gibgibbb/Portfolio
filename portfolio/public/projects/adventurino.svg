@@ -1,0 +1,16 @@
+<svg width="1200" height="675" viewBox="0 0 1200 675" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="adventurino-bg" x1="0" y1="0" x2="1200" y2="675" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0F172A"/>
+      <stop offset="1" stop-color="#16A34A"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#adventurino-bg)"/>
+  <rect x="140" y="120" width="920" height="435" rx="24" fill="#ffffff" fill-opacity="0.1"/>
+  <rect x="190" y="350" width="820" height="160" rx="20" fill="#14532D" fill-opacity="0.9"/>
+  <rect x="250" y="280" width="80" height="80" fill="#84CC16"/>
+  <rect x="345" y="240" width="80" height="120" fill="#A3E635"/>
+  <rect x="440" y="300" width="80" height="60" fill="#65A30D"/>
+  <text x="190" y="220" fill="#DCFCE7" font-family="Inter, Arial" font-size="56" font-weight="700">Adventurino</text>
+  <text x="190" y="265" fill="#BBF7D0" font-family="Inter, Arial" font-size="26">2D game engine and quest system</text>
+</svg>
