@@ -1,5 +1,5 @@
 import atlasImage from '../assets/Atlas.png'
-import antiqImage from '../assets/ANTIQ.png'
+import antiqImage from '../assets/Antiq.png'
 import adventurinoImage from '../assets/Adventurino.png'
 
 export const portfolioData = {
